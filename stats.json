@@ -2541,9 +2541,6 @@
     "penalty": true,
     "penalty_pushups": 30
   },
-  "pullups": {
-    "2026-11-13": 12
-  },
   "2026-11-16": {
     "morning": {
       "completed": [],
@@ -2632,5 +2629,8 @@
     "max_points": 10,
     "penalty": true,
     "penalty_pushups": 30
+  },
+  "pullups": {
+    "2026-11-27": 12
   }
 }
